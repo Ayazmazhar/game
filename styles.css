@@ -1234,7 +1234,7 @@ body.in-game .dashboard-grid {
 
   /* Extra canvas bottom padding so snake canvas is not covered by D-Pad */
   body.in-game .canvas-wrapper {
-    padding-bottom: 130px;
+    padding-bottom: 50px;
   }
 
   /* Slightly larger buttons on wider phones */
