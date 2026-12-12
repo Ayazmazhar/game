@@ -1084,7 +1084,7 @@ body.in-game .dashboard-grid {
 .mobile-dpad-grid {
   display: grid;
   grid-template-columns: repeat(3, 72px);
-  grid-template-rows: repeat(3, 72px);
+  grid-template-rows: repeat(3, 56px);
   gap: 6px;
 }
 
