@@ -1234,13 +1234,13 @@ body.in-game .dashboard-grid {
 
   /* Extra canvas bottom padding so snake canvas is not covered by D-Pad */
   body.in-game .canvas-wrapper {
-    padding-bottom: 15px;
+    padding-bottom: 0px;
   }
 
   /* Slightly larger buttons on wider phones */
   .mobile-dpad-grid {
     grid-template-columns: repeat(3, 80px);
-    grid-template-rows: repeat(3, 80px);
+    grid-template-rows: repeat(3, 56px);
   }
 
   .mobile-dpad-btn,
