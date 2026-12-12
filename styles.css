@@ -1240,7 +1240,7 @@ body.in-game .dashboard-grid {
   /* Slightly larger buttons on wider phones */
   .mobile-dpad-grid {
     grid-template-columns: repeat(3, 80px);
-    grid-template-rows: repeat(3, 56px);
+    grid-template-rows: repeat(3, 24px);
   }
 
   .mobile-dpad-btn,
